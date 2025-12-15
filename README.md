@@ -10,8 +10,6 @@ This system performs automated code reviews by analyzing the actual diff of a Gi
 It extracts modified lines, runs them through a multi-agent review pipeline, and produces actionable feedback—similar to a real human reviewer.
 
 
-
-
 ## Features
 
 - Fetches GitHub PR diffs dynamically
@@ -55,7 +53,7 @@ It extracts modified lines, runs them through a multi-agent review pipeline, and
 - LLM Service: Uses Groq (Llama 3.1 models) for generating review comments.
 
 
-## Installation
+## How to install...
 
 1️⃣ Clone the repository
 
